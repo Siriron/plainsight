@@ -1,5 +1,5 @@
-// The single place the deployed contract address lives. Paste the StudioNet address between the quotes after deploying.
-export const CONTRACT_ADDRESS = '' as string;
+// The single place the deployed contract address lives (StudioNet).
+export const CONTRACT_ADDRESS = '0x2910410144bec720e0323de8C86A476E7c617aAE' as string;
 
 export const STUDIONET = {
   chainId: '0xF22F', // 61999

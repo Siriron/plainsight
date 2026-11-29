@@ -8,7 +8,7 @@
 
 <br />
 
-![Status](https://img.shields.io/badge/status-building-yellow?style=flat-square)
+![Status](https://img.shields.io/badge/status-contract%20deployed-yellow?style=flat-square)
 ![Network](https://img.shields.io/badge/network-StudioNet-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
 ![Stack](https://img.shields.io/badge/stack-React%20%2B%20Vite%20%2B%20GenVM-2b5a86?style=flat-square)
@@ -89,7 +89,7 @@ Every value above is produced by a named branch of the contract and exercised by
 
 | Network | Address | Explorer |
 |---|---|---|
-| StudioNet | not deployed yet | |
+| StudioNet | `0x2910410144bec720e0323de8C86A476E7c617aAE` | [View](https://explorer-studio.genlayer.com/address/0x2910410144bec720e0323de8C86A476E7c617aAE) |
 
 StudioNet is a temporary test network: deployed addresses may not survive resets. The repository tests below are the proof of behavior, not the address.
 
@@ -118,7 +118,7 @@ python check_frontend_vs_schema.py contracts/plainsight.py src
 
 The tests pin GenVM v0.2.16 (`sdk_version` in every deploy). Unpinned, `genlayer-test` resolves GitHub's latest GenVM release, which can be a release candidate whose bundle is not published.
 
-After deploying `contracts/plainsight.py` in GenLayer Studio, paste the address into `src/config/chains.ts` (one line). Full steps: [`docs/deployment.md`](./docs/deployment.md)
+The contract address is one constant in `src/config/chains.ts`. Full steps: [`docs/deployment.md`](./docs/deployment.md)
 
 <br />
 
@@ -150,7 +150,7 @@ LICENSE                            MIT
 
 </div>
 
-140 tests pass with `pytest tests -q -p no:cacheprovider` on GenVM v0.2.16; `genvm-lint check`, `genvm-lint typecheck` and `npm run build` pass. The tests execute the real contract with Bluesky's responses mocked. They prove the rules, the validators' exact-agreement check, every verdict, the money paths with exact amounts, the bounded exits and the guards. They do not prove how the live Bluesky services answer, how real validators behave, or multi-node timing. The contract is not deployed, the app has not been run against StudioNet, and the interface has not been opened in a browser here.
+140 tests pass with `pytest tests -q -p no:cacheprovider` on GenVM v0.2.16; `genvm-lint check`, `genvm-lint typecheck` and `npm run build` pass. The tests execute the real contract with Bluesky's responses mocked. They prove the rules, the validators' exact-agreement check, every verdict, the money paths with exact amounts, the bounded exits and the guards. They do not prove how the live Bluesky services answer, how real validators behave, or multi-node timing. The contract is deployed to StudioNet at the address above, but I did not exercise it there: the app has not been run against StudioNet and the interface has not been opened in a browser here.
 
 <br />
 

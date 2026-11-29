@@ -2,6 +2,8 @@
 
 ## Contract (StudioNet)
 
+Deployed at `0x2910410144bec720e0323de8C86A476E7c617aAE` ([explorer](https://explorer-studio.genlayer.com/address/0x2910410144bec720e0323de8C86A476E7c617aAE)). To redeploy:
+
 1. Open GenLayer Studio (studio.genlayer.com), create a file with the contents of `contracts/plainsight.py`, and deploy it. The constructor takes no arguments.
 2. Use Run and Debug to confirm one read (`policy`) and one write (`create_bond` with a small reward) before wiring the app.
 3. Copy the deployed address into `src/config/chains.ts` (`CONTRACT_ADDRESS`). It is the only place the address lives.
